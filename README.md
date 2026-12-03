@@ -1,4 +1,4 @@
-# old-ai-n
+# ai-n-old
 
 Old, unmaintained project. No longer developed.
 
